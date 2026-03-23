@@ -1,8 +1,16 @@
-# React + Vite
+# Weather Dashboard App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features
+- Current weather data using Open-Meteo API
+- Air quality data integration
+- Location search
+- Geolocation support
 
-Currently, two official plugins are available:
+## Tech Stack
+- React.js
+- Open-Meteo API
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Upcoming Features
+- Historical weather analysis
+- Interactive charts
+- Date range filtering
